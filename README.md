@@ -19,7 +19,7 @@ The report is organized into five pages:
 | **Comparison** | Sales, profit, and quantity side by side for two time periods |
 | **Edit interactions** | A test page for checking how charts filter each other |
 
-![Overview page]()
+![Overview page](<img width="1282" height="727" alt="Sales Dashboard 1" src="https://github.com/user-attachments/assets/cbcae621-fb4b-40a7-a6c5-4087743193a5" />)
 
 ![Top and bottom 5 analysis page]()
 
