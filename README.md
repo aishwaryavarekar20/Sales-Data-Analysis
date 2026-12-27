@@ -21,7 +21,7 @@ The report is organized into five pages:
 
 ![Overview page](<img width="1282" height="727" alt="Sales Dashboard 1" src="https://github.com/user-attachments/assets/cbcae621-fb4b-40a7-a6c5-4087743193a5" />)
 
-![Top and bottom 5 analysis page]()
+![Top and bottom 5 analysis page](<img width="1300" height="726" alt="Sales dashboard 2" src="https://github.com/user-attachments/assets/82f60e86-b022-4e32-8c93-061922302704" />)
 
 ![Comparison page]()
 
