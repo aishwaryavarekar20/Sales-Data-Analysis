@@ -23,7 +23,8 @@ The report is organized into five pages:
 
 ![Top and bottom 5 analysis page](<img width="1300" height="726" alt="Sales dashboard 2" src="https://github.com/user-attachments/assets/82f60e86-b022-4e32-8c93-061922302704" />)
 
-![Comparison page]()<img width="1290" height="728" alt="Sales dashboard 3" src="https://github.com/user-attachments/assets/66a103d2-5195-4cc9-96ac-2c6ef2bd1bf7" />
+![Comparison page](<img width="1290" height="728" alt="Sales dashboard 3" src="https://github.com/user-attachments/assets/66a103d2-5195-4cc9-96ac-2c6ef2bd1bf7" />)
+
 
 ## Data Model
 
